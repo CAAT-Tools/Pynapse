@@ -190,7 +190,7 @@ uv run python validate_pynapse.py /path/to/output /path/to/reference
 | `*PreF.tif` / `*PostF.tif` | Filtered images |
 | `*RoiSet.zip` | ROI collections (loadable in ImageJ/Fiji) |
 
-### Presentation outputs (in `dest_dir/present/`)
+### Presentation outputs
 
 | File | Description |
 |------|-------------|
