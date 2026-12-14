@@ -151,20 +151,20 @@ uv run python validate_pynapse.py /path/to/output /path/to/reference
 
 | File | Description |
 |------|-------------|
-| `Syn Pre Results.txt` | Synaptic pre-synaptic puncta measurements |
-| `Syn Post Results.txt` | Synaptic post-synaptic puncta measurements |
-| `All Pre Results.txt` | All detected pre-synaptic puncta |
-| `All Post Results.txt` | All detected post-synaptic puncta |
-| `CorrResults.txt` | Pre-to-Post correlation/colocalization results |
-| `CorrResults2.txt` | Post-to-Pre correlation/colocalization results |
-| `Collated ResultsIF.txt` | Summary statistics per image |
+| `Syn Pre Results.tsv` | Synaptic pre-synaptic puncta measurements |
+| `Syn Post Results.tsv` | Synaptic post-synaptic puncta measurements |
+| `All Pre Results.tsv` | All detected pre-synaptic puncta |
+| `All Post Results.tsv` | All detected post-synaptic puncta |
+| `CorrResults.tsv` | Pre-to-Post correlation/colocalization results |
+| `CorrResults2.tsv` | Post-to-Pre correlation/colocalization results |
+| `Collated ResultsIF.tsv` | Summary statistics per image |
 | `IFALog.txt` | Time-stamped log of batch run |
 
 ### Per-image files
 
 | Pattern | Description |
 |---------|-------------|
-| `*Pre.txt` / `*Post.txt` | Individual image measurements |
+| `*Pre.tsv` / `*Post.tsv` | Individual image measurements |
 | `*PreF.tif` / `*PostF.tif` | Filtered images |
 | `*RoiSet.zip` | ROI collections (loadable in ImageJ/Fiji) |
 
@@ -172,8 +172,8 @@ uv run python validate_pynapse.py /path/to/output /path/to/reference
 
 | File | Description |
 |------|-------------|
-| `Batch_Synapse_Report.csv` | Comprehensive report for all images |
-| `*_Report.csv` | Per-image detailed reports |
+| `dest_dir/present/Batch_Synapse_Report.csv` | Comprehensive report of all images |
+| `dest_dir/result_tables/*Results.tsv` | Per-image detailed reports |
 
 ## Configuration Reference
 
