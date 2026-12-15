@@ -48,7 +48,7 @@ sudo apt install unzip gedit libx11-dev
 
 ### Copy Pynapse from GitHub
 ```bash
-git clone https://github.com/ciid87/Pynapse.git 
+git clone https://github.com/CAAT-Tools/Pynapse.git
 ```
 
 ### Install dependencies
